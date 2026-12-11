@@ -1,0 +1,135 @@
+{
+  "engine": "ContextForge v1.0.0",
+  "chunkingConfig": {
+    "chunkSize": 420,
+    "chunkOverlap": 70
+  },
+  "embeddingDimensions": 384,
+  "summary": {
+    "totalDocuments": 5,
+    "totalChunks": 11,
+    "totalWords": 524
+  },
+  "ingestedSources": [
+    {
+      "id": 1,
+      "sourceUri": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+      "sourceType": "web",
+      "title": "Don't Block the Event Loop (or the Worker Pool) | Node.js Learn",
+      "extractor": "fetch+readability",
+      "wordCount": 183,
+      "chunkCount": 4,
+      "contentHash": "6032bbbe2f5dd066acec9d4e3668774556c758c0a77dc62333b226d0a732d3ba",
+      "status": "inserted"
+    },
+    {
+      "id": 2,
+      "sourceUri": "https://www.sqlite.org/wal.html",
+      "sourceType": "web",
+      "title": "Write-Ahead Logging — SQLite Official Documentation",
+      "extractor": "fetch+readability",
+      "wordCount": 110,
+      "chunkCount": 2,
+      "contentHash": "2b76a2e631e0322bfbe9bb6df5871d9b5d806c00e34d794ae74f05f3bb907931",
+      "status": "inserted"
+    },
+    {
+      "id": 3,
+      "sourceUri": "https://docs.python.org/3/tutorial/introduction.html",
+      "sourceType": "web",
+      "title": "3. An Informal Introduction to Python — Python Documentation",
+      "extractor": "fetch+readability",
+      "wordCount": 118,
+      "chunkCount": 2,
+      "contentHash": "6fee1eb6061777ddfcbbb312e7b5b72a4d414694391d55809e770597c449bc4b",
+      "status": "inserted"
+    },
+    {
+      "id": 4,
+      "sourceUri": "./sample-docs/node-streams-notes.txt",
+      "sourceType": "file",
+      "title": "node-streams-notes",
+      "extractor": "local(.txt)",
+      "wordCount": 52,
+      "chunkCount": 1,
+      "contentHash": "be12fc3c0110eda45d18bfd4bf8593a611dde38114718750503d29a13039b688",
+      "status": "inserted"
+    },
+    {
+      "id": 5,
+      "sourceUri": "./sample-docs/rag-architecture.md",
+      "sourceType": "file",
+      "title": "Local RAG Ingestion Pipeline",
+      "extractor": "local(.md)",
+      "wordCount": 61,
+      "chunkCount": 2,
+      "contentHash": "0c2ef74fa03eda4c48d4605cb25c3a127333f5f85ee2db4338cb84b7e0f18dab",
+      "status": "inserted"
+    }
+  ],
+  "sampleSearches": [
+    {
+      "query": "How does Node.js handle CPU-intensive tasks without blocking the Event Loop?",
+      "topResults": [
+        {
+          "chunkId": 3,
+          "title": "Don't Block the Event Loop (or the Worker Pool) | Node.js Learn",
+          "sourceUri": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+          "chunkIndex": 2,
+          "score": 0.5895,
+          "excerpt": "e for fulfilling non-blocking asynchronous requests like network I/O. Node.js uses the Worker Pool via libuv to handle expensive tasks, including I/O for which an operating system does not provide a non-blocking version,..."
+        },
+        {
+          "chunkId": 1,
+          "title": "Don't Block the Event Loop (or the Worker Pool) | Node.js Learn",
+          "sourceUri": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+          "chunkIndex": 0,
+          "score": 0.5369,
+          "excerpt": "Node.js runs JavaScript code in the Event Loop (initialization and callbacks), and offers a Worker Pool to handle expensive tasks like file I/O. The secret to the scalability of Node.js is that it uses a small number of ..."
+        }
+      ]
+    },
+    {
+      "query": "Why is SQLite WAL mode faster for concurrent readers and writers?",
+      "topResults": [
+        {
+          "chunkId": 5,
+          "title": "Write-Ahead Logging — SQLite Official Documentation",
+          "sourceUri": "https://www.sqlite.org/wal.html",
+          "chunkIndex": 0,
+          "score": 0.6092,
+          "excerpt": "The default method by which SQLite implements atomic commit and rollback is a rollback journal. Beginning with version 3.7.0, a Write-Ahead Log (WAL) option is available.\n\nAdvantages of WAL include: WAL is significantly ..."
+        },
+        {
+          "chunkId": 8,
+          "title": "3. An Informal Introduction to Python — Python Documentation",
+          "sourceUri": "https://docs.python.org/3/tutorial/introduction.html",
+          "chunkIndex": 1,
+          "score": 0.4187,
+          "excerpt": ". A hash character within a string literal is just a hash character.\n\nUsing Python as a Calculator: the interpreter acts as a simple calculator where you can type an expression and it writes the value. Expression syntax ..."
+        }
+      ]
+    },
+    {
+      "query": "How does SHA-256 deduplication avoid re-embedding unchanged documents?",
+      "topResults": [
+        {
+          "chunkId": 10,
+          "title": "Local RAG Ingestion Pipeline",
+          "sourceUri": "./sample-docs/rag-architecture.md",
+          "chunkIndex": 0,
+          "score": 0.5671,
+          "excerpt": "# Local RAG Ingestion Pipeline\n\nA clean ingestion pipeline separates fetching, boilerplate removal, deduplication, chunking, embedding generation, and vector indexing into independent stages.\n\nUsing SHA-256 content hashi..."
+        },
+        {
+          "chunkId": 11,
+          "title": "Local RAG Ingestion Pipeline",
+          "sourceUri": "./sample-docs/rag-architecture.md",
+          "chunkIndex": 1,
+          "score": 0.4073,
+          "excerpt": "re-running crawls on documentation sites or local research folders.\n\nSentence-aware chunking with 10 to 15 percent overlap preserves context across boundaries so retrieval models do not lose key definitions."
+        }
+      ]
+    }
+  ]
+}

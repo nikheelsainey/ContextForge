@@ -1,0 +1,5 @@
+Node.js Backend Notes for AI Engineers
+
+SQLite with WAL mode and sqlite-vec lets a single local CLI store raw documents, metadata, and dense 384-dimensional embeddings without running Docker or external vector servers.
+
+Structured logging via Pino keeps CLI output readable in a terminal while emitting machine-parseable JSON when run inside CI/CD pipelines.
