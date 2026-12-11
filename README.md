@@ -8,7 +8,7 @@
 
 Watch the terminal walkthrough:
 
-![ContextForge Demo](../assets/contextforge_demo.gif)
+![ContextForge Demo](./assets/demo.gif)
 
 
 What the demo shows:
