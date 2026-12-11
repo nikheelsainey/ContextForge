@@ -6,7 +6,9 @@
 
 ## Demo
 
-Watch the terminal walkthrough: [./assets/contextforge_demo.gif]
+Watch the terminal walkthrough:
+
+![Terminal walkthrough](./assets/contextforge%20demo.gif)
 
 What the demo shows:
 
